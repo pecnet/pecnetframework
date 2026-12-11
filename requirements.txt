@@ -1,0 +1,8 @@
+matplotlib
+numpy
+pandas
+pywavelets
+scikit-learn
+seaborn
+torch
+yfinance

@@ -31,10 +31,12 @@ if __name__ == '__main__':
         error_sequence_size=8,
         wavelet_type="haar",
         scale_factor=1.3,
-        input_normalization_type=None,
+        normalization_type=None,
         target_normalization_type="window_mean",
         conjoincy=False,
-        test_ratio=0.05
+        test_ratio=0.05,
+        profile="target",
+        fit=True
     )
     preprocessed_inputs_train.append(X_train_0)
     preprocessed_inputs_test.append(X_test_0)
@@ -50,10 +52,12 @@ if __name__ == '__main__':
             error_sequence_size=8,
             wavelet_type="haar",
             scale_factor=1.3,
-            input_normalization_type=None,
+            normalization_type=None,
             target_normalization_type="window_mean",
             conjoincy=False,
-            test_ratio=0.05
+            test_ratio=0.05,
+            profile=f"input_{col}",
+            fit=True
         )
 
         preprocessed_inputs_train.append(X_train)
