@@ -1,0 +1,23 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+# build/ also holds every LaTeX output of the reports; the PDFs kept are in docs/pdf/
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+logs
+
+.claude
+CLAUDE.md
+pecnet_papers
+docs
+archive
+
+54_SAK_UNIV_PROB_1min.dat
+energy_release*.csv
+5G_ProcessedData.csv

@@ -43,7 +43,9 @@ if __name__ == '__main__':
                                                                 normalization_type=None, #standard,minmax etc.
                                                                 target_normalization_type="window_mean",
                                                                 conjoincy=False,
-                                                                test_ratio=0.05)
+                                                                test_ratio=0.05,
+                                                                profile="target",
+                                                                fit=True)
 
     # preprocesses supportive data and splits it into train and test sets
     X_train_index, X_test_index, _, _=DataPreprocessor().preprocess(data=nasdaq100index_prices,
@@ -56,7 +58,9 @@ if __name__ == '__main__':
                                                                 normalization_type=None, #standard,minmax etc.
                                                                 target_normalization_type="window_mean", #window_mean, ema etc.
                                                                 conjoincy=False,
-                                                                test_ratio=0.05)
+                                                                test_ratio=0.05,
+                                                                profile="input_nasdaq100",
+                                                                fit=True)
     # set a seed for reproducibility
     Utility.set_seed(42)
 
